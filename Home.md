@@ -1,17 +1,27 @@
-<p align="center"><img src="https://raw.githubusercontent.com/erickfaria/orbilume/v0.3.1/src/main/resources/images/orbilume/icon.svg" width="64" height="64" alt=""></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/erickfaria/orbilume/v0.4.0/src/main/resources/images/orbilume/icon.svg" width="64" height="64" alt="">
+</p>
 <h1 align="center">Orbilume</h1>
-<p align="center">Find recent available Sentinel-2 imagery, compare dates, and verify features for collaborative mapping in JOSM.</p>
+<p align="center">Explore Sentinel-2 imagery for collaborative mapping in JOSM.</p>
+<p align="center">
+  <a href="https://github.com/erickfaria/orbilume/wiki/Installation">Installation</a> ·
+  <a href="https://github.com/erickfaria/orbilume/wiki/Mapping-Example">Try the walkthrough</a> ·
+  <a href="https://github.com/erickfaria/orbilume/releases/latest">Download</a>
+</p>
 
-| Start here | What you'll find |
-| --- | --- |
-| [Installation](Installation) | Requirements, setup, updates, and removal |
-| [Imagery workflow](Imagery-Workflow) | Area of interest, scene search, and composition recipes |
-| [Troubleshooting](Troubleshooting-and-Privacy) | Provider limits and common errors |
-| [Sources, licenses, and privacy](Sources-and-Licenses) | Original licenses, official provider documentation, and what leaves JOSM |
-| [Releases](https://github.com/erickfaria/orbilume/releases) | Installable JARs, release notes, and SHA-256 checksums |
+Orbilume helps OpenStreetMap contributors find recent available imagery, compare dates, and check a feature before drawing. It displays Copernicus Sentinel-2 imagery as a reference layer. Editing and uploading are done with JOSM's own tools under the mapper's control.
 
-![Sentinel-2 natural-color imagery in JOSM](https://raw.githubusercontent.com/erickfaria/orbilume/v0.3.1/docs/images/orbilume-josm.png)
+![Natural-color Sentinel-2 imagery displayed in JOSM](https://raw.githubusercontent.com/erickfaria/orbilume/v0.4.0/docs/images/orbilume-josm.png)
 
 *Contains modified Copernicus Sentinel data 2026, accessed through Earth Search (Element 84).*
 
-Orbilume is independent, free and open source. It displays reference imagery. Mapping, validation, and publication remain in the hands of each contributor using JOSM.
+## Find the right guide
+
+| I want to… | Go to |
+| --- | --- |
+| Install, verify, or update the plugin | [Installation](Installation) |
+| Find a scene or choose a band combination | [Imagery workflow](Imagery-Workflow) |
+| Compare two dates in a public sample area | [Vienna walkthrough](Mapping-Example) |
+| Fix an empty search or blank layer | [Troubleshooting](Troubleshooting-and-Privacy) |
+| Read the original terms or see what the plugin sends | [Sources, licenses, and privacy](Sources-and-Licenses) |
+| Report a bug or suggest an improvement | [GitHub issues](https://github.com/erickfaria/orbilume/issues) |

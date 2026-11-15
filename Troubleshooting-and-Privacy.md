@@ -12,6 +12,6 @@
 
 See [Sources, licenses, and privacy](Sources-and-Licenses) for the original terms and a description of the data sent to each provider.
 
-When reporting an issue, include the Orbilume version, JOSM revision, Java version, imagery provider, and the error text. Share a public example AOI if it helps reproduce the problem.
+Try the [public Vienna example](Mapping-Example) to see whether the problem also occurs with a known area and two matching scenes. When reporting a problem, include the Orbilume version, JOSM revision, Java version, provider, and error text.
 
 [Report an issue](https://github.com/erickfaria/orbilume/issues) · [Earth Search](https://github.com/Element84/earth-search) · [Copernicus EOPF Explorer](https://explorer.eopf.copernicus.eu/)
