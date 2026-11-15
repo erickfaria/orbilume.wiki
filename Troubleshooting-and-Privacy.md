@@ -1,4 +1,4 @@
-# Troubleshooting and privacy
+# Troubleshooting
 
 | Symptom | What to check |
 | --- | --- |
@@ -8,8 +8,9 @@
 | Earth Search layer is blank | Use Web Mercator (EPSG:3857) and check that the scene covers the AOI. |
 | AOI cloud estimate is unavailable | The scene may have no readable classification band or no valid samples in the AOI. Try another Earth Search scene. |
 | EOPF shows tile errors | Check provider availability and try Earth Search if needed. |
+| A provider is limiting requests | Wait before trying again. |
 
-Search sends the bounding rectangle, dates, and scene cloud limit to the selected imagery provider. Earth Search also receives HTTPS requests for public imagery byte ranges. The plugin decodes crops in memory. EOPF tiles use JOSM's normal cache and proxy settings. Object IDs, tags and edit contents stay in JOSM. Orbilume has no accounts, telemetry, or OSM upload feature.
+See [Sources, licenses, and privacy](Sources-and-Licenses) for the original terms and a description of the data sent to each provider.
 
 When reporting an issue, include the Orbilume version, JOSM revision, Java version, imagery provider, and the error text. Share a public example AOI if it helps reproduce the problem.
 

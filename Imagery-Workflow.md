@@ -4,8 +4,6 @@
 2. Choose a provider and set acquisition dates and a maximum scene cloud percentage. Click **Search**.
 3. Select a scene and a composition, then click **Load imagery**. Hide or remove the imagery in the Layers panel.
 
-![Scene search in Orbilume v0.3.1](https://raw.githubusercontent.com/erickfaria/orbilume/v0.3.1/docs/images/orbilume-search.png)
-
 | Composition | RGB channels | Use |
 | --- | --- | --- |
 | Natural color | B04, B03, B02 | Identify visible features |
@@ -16,8 +14,10 @@
 
 Choose a scene and click **Preview AOI** for a small natural-color crop. The preview estimates cloud and cloud shadow from the Sentinel-2 Scene Classification Layer. It also shows the share of the AOI with valid samples. The catalog filter still uses scene-wide cloud cover.
 
-![AOI preview with cloud, shadow, and valid coverage estimates](https://raw.githubusercontent.com/erickfaria/orbilume/73bd80f17865428ec8557346b8b0f6fe75976489/docs/images/orbilume-preview.png)
+![AOI preview with cloud, shadow, and valid coverage estimates](https://raw.githubusercontent.com/erickfaria/orbilume/main/docs/images/orbilume-preview.png)
 
 Select two scenes from different dates with Ctrl-click (Cmd-click on macOS), choose one composition, and click **Compare dates**. Right-click the resulting layer and choose **Switch to [date]**. The dates share one extent and pixel grid. Switching leaves the current map view in place.
 
 Compare persistent features across dates before interpreting a land-use boundary.
+
+[Sources, licenses, and privacy](Sources-and-Licenses)
