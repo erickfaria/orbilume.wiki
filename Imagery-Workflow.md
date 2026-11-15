@@ -16,6 +16,8 @@
 
 Choose a scene and click **Preview AOI** for a small natural-color crop. The preview estimates cloud and cloud shadow from the Sentinel-2 Scene Classification Layer. It also shows the share of the AOI with valid samples. The catalog filter still uses scene-wide cloud cover.
 
+![AOI preview with cloud, shadow, and valid coverage estimates](https://raw.githubusercontent.com/erickfaria/orbilume/73bd80f17865428ec8557346b8b0f6fe75976489/docs/images/orbilume-preview.png)
+
 Select two scenes from different dates with Ctrl-click (Cmd-click on macOS), choose one composition, and click **Compare dates**. Right-click the resulting layer and choose **Switch to [date]**. The dates share one extent and pixel grid. Switching leaves the current map view in place.
 
 Compare persistent features across dates before interpreting a land-use boundary.
