@@ -1,5 +1,7 @@
 # Sources, licenses, and privacy
 
+For the documentation included with the plugin, see [Sources, licenses, and privacy in the source repository](https://github.com/erickfaria/orbilume/blob/main/docs/Sources-and-Licenses.md).
+
 Orbilume is an independent, free and open-source JOSM plugin for collaborative mapping. It helps contributors find recent available Sentinel-2 imagery, compare acquisition dates, and verify what they see before drawing with JOSM's own tools. Check the acquisition date and scene coverage before interpreting features.
 
 ## Software and images
@@ -24,4 +26,4 @@ Orbilume has no account system, telemetry, or upload functions. The providers re
 
 ## Contributing to OpenStreetMap
 
-Orbilume provides reference imagery. It creates no map objects and publishes no edits. Drawing, validation, and submission are separate actions in JOSM under the mapper's control. Record the source of your edits as appropriate and consult the [OpenStreetMap copyright and contribution page](https://www.openstreetmap.org/copyright). For imports or editing automation used alongside Orbilume, see the [Import Guidelines](https://wiki.openstreetmap.org/wiki/Import/Guidelines) and [Automated Edits Code of Conduct](https://wiki.openstreetmap.org/wiki/Automated_Edits_code_of_conduct).
+Orbilume provides reference imagery. It creates no map objects and publishes no edits. Drawing, validation, and submission are separate actions in JOSM under the mapper's control. When you use this imagery for an edit, record `source=Sentinel-2` in the changeset and credit any other sources you used. See the [Sentinel-2 changeset guidance](https://wiki.openstreetmap.org/wiki/Sentinel-2#Changeset_Source) and the [OpenStreetMap copyright and contribution page](https://www.openstreetmap.org/copyright). For imports or editing automation used alongside Orbilume, see the [Import Guidelines](https://wiki.openstreetmap.org/wiki/Import/Guidelines) and [Automated Edits Code of Conduct](https://wiki.openstreetmap.org/wiki/Automated_Edits_code_of_conduct).

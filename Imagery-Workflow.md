@@ -24,4 +24,6 @@ Select two scenes from different dates with Ctrl-click (Cmd-click on macOS), cho
 
 Compare persistent features across dates before interpreting a land-use boundary.
 
+When you use Sentinel-2 imagery to edit OpenStreetMap, record `source=Sentinel-2` in the changeset. [OpenStreetMap changeset guidance](https://wiki.openstreetmap.org/wiki/Sentinel-2#Changeset_Source)
+
 [Sources, licenses, and privacy](Sources-and-Licenses)
